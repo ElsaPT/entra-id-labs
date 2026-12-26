@@ -33,6 +33,6 @@ Completed
 
 
 ## SC-300 Exam Objectives: 
-1.1 (Configure and manage a Microsoft Entra tenant)
-1.2 (Create, configure, and manage Microsoft Entra identities)
-3.2 (Enterprise Application Management).
+- 1.1 (Configure and manage a Microsoft Entra tenant);
+- 1.2 (Create, configure, and manage Microsoft Entra identities);
+- 3.2 (Enterprise Application Management).
