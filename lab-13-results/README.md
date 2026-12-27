@@ -43,12 +43,9 @@ No changes were made to the tenant's security configuration.
 - Licensing and environment prerequisites should be validated before implementation.
 
 ## Evidence
+![Conditional Access licensing restriction](screenshots/Lab13_1.png)
 
-### Conditional Access – Licensing Limitation
-
-screenshots/Lab13_1.png
-
-Verified that Conditional Access policy creation was unavailable due to insufficient Microsoft Entra ID Premium licensing. No security settings were modified.
+*Figure 1 – Conditional Access policy creation was unavailable due to insufficient Microsoft Entra ID Premium licensing. No security settings were modified.*
 
 ## Status
 
