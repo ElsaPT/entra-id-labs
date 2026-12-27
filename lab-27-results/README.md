@@ -1,0 +1,48 @@
+
+# Lab 27 – Microsoft Sentinel & KQL
+
+## Objective
+
+Explore Microsoft Sentinel, Azure Log Analytics, and Kusto Query Language (KQL) for identity security monitoring.
+
+## Lab Environment
+
+- Microsoft Azure subscription
+- Azure Log Analytics
+- Microsoft Sentinel (configuration in progress)
+
+## Tasks Performed
+
+### 1. Log Analytics Workspace Configuration
+
+- Accessed Microsoft Sentinel in the Azure portal.
+- Started the creation of a Log Analytics workspace.
+- Configured the resource group `SentinelLogAnalytics`.
+- Configured the workspace `TrainSC300`.
+- Selected North Europe as the deployment region.
+- Successfully passed the configuration validation.
+
+## Challenges and Troubleshooting
+
+### Regional Deployment Restriction
+
+The initial deployment attempt encountered an Azure regional eligibility restriction (`RequestDisallowedByAzure`).
+
+North Europe was selected as an alternative region, and the workspace configuration passed validation.
+
+## Key Learnings
+
+- Microsoft Sentinel uses Log Analytics workspaces to store and query security data.
+- Azure resource deployment depends on regional availability and subscription eligibility.
+- Workspace pricing depends on data ingestion and retention.
+- Azure deployment errors can be investigated before creating resources.
+
+## Evidence
+
+![Log Analytics workspace configuration](screenshots/Lab27Sentinel_1.png)
+
+*Figure 1 – Successfully validated a Log Analytics workspace configuration in North Europe for Microsoft Sentinel.*
+
+## Status
+
+In Progress – Workspace configuration validated; deployment and Microsoft Sentinel integration pending.
