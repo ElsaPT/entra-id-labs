@@ -44,7 +44,11 @@ No changes were made to the tenant's security configuration.
 
 ## Evidence
 
-Screenshot documenting the licensing restriction.
+### Conditional Access – Licensing Limitation
+
+screenshots/Lab13_1.png
+
+Verified that Conditional Access policy creation was unavailable due to insufficient Microsoft Entra ID Premium licensing. No security settings were modified.
 
 ## Status
 
