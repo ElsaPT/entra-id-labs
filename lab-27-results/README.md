@@ -39,13 +39,21 @@ North Europe was selected as an alternative region, and the workspace configurat
 
 ## Evidence
 
+
 ![Log Analytics workspace configuration](screenshots/Lab27Sentinel_1.png)
 
 *Figure 1 – Successfully validated a Log Analytics workspace configuration in North Europe for Microsoft Sentinel.*
 
+
 ![Log Analytics workspace configuration](screenshots/Lab27Sentinel_2.png)
 
 *Figure 2 – Successfully deployed an Azure Log Analytics workspace in North Europe.*
+
+
+
+![Log Analytics workspace configuration](screenshots/Lab27Sentinel_3.png)
+
+*Figure 3 – Successfully enabled Microsoft Sentinel on the TrainSC300 Log Analytics workspace.*
 
 ## Status
 
