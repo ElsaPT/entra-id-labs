@@ -13,7 +13,7 @@ Explore Microsoft Sentinel, Azure Log Analytics, and Kusto Query Language (KQL) 
 
 ## Tasks Performed
 
-### 1. Log Analytics Workspace Configuration
+### Log Analytics Workspace Configuration
 
 1. Accessed Microsoft Sentinel in the Azure portal.
 2. Started the creation of a Log Analytics workspace.
