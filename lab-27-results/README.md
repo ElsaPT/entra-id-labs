@@ -76,3 +76,24 @@ Figure 7 – Executing a KQL query against the AuditLogs table in Microsoft Defe
 ## Status
 
 In Progress – Workspace configuration validated; deployment and Microsoft Sentinel integration pending.
+
+
+
+## SC-300 Exam Topics and Subtopics Covered
+
+- **1. Implement and manage user identities**
+  - **1.2. Create, configure, and manage Microsoft Entra identities**
+    - Create and manage users.
+
+- **2. Implement authentication and access management**
+  - **2.3. Manage risk by using Microsoft Entra ID Protection** (indirectly related)
+    - Monitor and investigate identity-related risks.
+
+- **Cross-cutting technical skills**
+  - Microsoft Entra ID Audit Logs
+  - Diagnostic Settings and Log Analytics
+  - Microsoft Sentinel integration
+  - Microsoft Defender Advanced Hunting
+  - Kusto Query Language (KQL)
+
+*Note: Microsoft Sentinel integration is complementary to the SC-300 exam objectives and is not a standalone exam objective.*
