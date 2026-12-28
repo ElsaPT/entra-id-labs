@@ -133,14 +133,14 @@ North Europe was selected as an alternative region, allowing the workspace to be
 
 ## Status
 
-**Partially Completed – Core Configuration and Audit Log Validation Successful**
+**Core Objectives Completed | Additional Tasks Deferred**
+- **Completed:** Log Analytics workspace deployment and Microsoft Sentinel integration.
+- **Completed:** Microsoft Entra ID data connector configuration and connection validation.
+- **Completed:** Audit Logs ingestion, test event generation, and KQL query execution.
+- **Deferred:** Sign-in Logs export due to unavailable Microsoft Entra ID P1/P2 licensing.
+- **Deferred:** Additional User IDs KQL query due to Microsoft Defender authentication restrictions (AADSTS500200).
 
-- Log Analytics workspace successfully deployed.
-- Microsoft Sentinel enabled.
-- Microsoft Entra ID data connector connected.
-- Audit Logs successfully configured and queried.
-- Sign-in Logs export not enabled due to licensing limitations.
-- Original User IDs query not completed due to subsequent authentication restrictions.
+The core configuration and audit log validation were successfully completed. The remaining tasks and their technical limitations are documented in the Challenges and Troubleshooting section.
 
 ## SC-300 Exam Topics and Subtopics Covered
 
