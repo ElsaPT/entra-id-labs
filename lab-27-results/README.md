@@ -15,12 +15,14 @@ Explore Microsoft Sentinel, Azure Log Analytics, and Kusto Query Language (KQL) 
 
 ### 1. Log Analytics Workspace Configuration
 
-- Accessed Microsoft Sentinel in the Azure portal.
-- Started the creation of a Log Analytics workspace.
-- Configured the resource group `SentinelLogAnalytics`.
-- Configured the workspace `TrainSC300`.
-- Selected North Europe as the deployment region.
-- Successfully passed the configuration validation.
+1. Accessed Microsoft Sentinel in the Azure portal.
+2. Started the creation of a Log Analytics workspace.
+3. Configured the resource group `SentinelLogAnalytics`.
+4. Configured the workspace `TrainSC300`.
+5. Selected North Europe as the deployment region.
+6. Successfully validated the workspace configuration.
+7. Created and deployed the Log Analytics workspace.
+8. Added the workspace to Microsoft Sentinel.
 
 ## Challenges and Troubleshooting
 
