@@ -56,7 +56,21 @@ North Europe was selected as an alternative region, and the workspace configurat
 
 
 ![Log Analytics workspace configuration](screenshots/Lab27Sentinel_4.png)
+
 Figure 4 – Microsoft Sentinel workspace successfully connected to the Microsoft Defender portal.
+
+![Log Analytics workspace configuration](screenshots/Lab27Sentinel_5.png)
+
+Figure 5 – Configuring Microsoft Entra ID diagnostic settings to forward AuditLogs to the Microsoft Sentinel Log Analytics workspace.
+
+
+![Log Analytics workspace configuration](screenshots/Lab27Sentinel_6.png)
+
+Figure 6 – Verifying the creation of a test user through Microsoft Entra ID audit logs and modified properties.
+
+![Log Analytics workspace configuration](screenshots/Lab27Sentinel_7.png)
+
+Figure 7 – Executing a KQL query against the AuditLogs table in Microsoft Defender Advanced Hunting to validate log ingestion.
 
 
 ## Status
