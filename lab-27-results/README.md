@@ -30,12 +30,7 @@ Explore Microsoft Sentinel, Azure Log Analytics, and Kusto Query Language (KQL) 
 - Confirmed that Audit Logs were enabled and successfully ingested into Microsoft Sentinel.
 - Validated the connection using KQL queries.
 
-### Sign-in Logs Licensing Limitation
 
-- Checked the available Microsoft Entra ID licenses.
-- No account SKUs were found in the tenant.
-- Sign-in Logs export was not enabled because Microsoft Entra ID P1 or P2 licensing was unavailable.
-- Continued the lab using Audit Logs.
 
 ## Challenges and Troubleshooting
 
@@ -45,7 +40,23 @@ The initial deployment attempt encountered an Azure regional eligibility restric
 
 North Europe was selected as an alternative region, and the workspace configuration passed validation.
 
+### Sign-in Logs Licensing Limitation
 
+- Checked the available Microsoft Entra ID licenses.
+- No account SKUs were found in the tenant.
+- Sign-in Logs export was not enabled because Microsoft Entra ID P1 or P2 licensing was unavailable.
+- Continued the lab using Audit Logs.
+
+### Microsoft Defender Authentication Limitation
+
+- Attempted to access Microsoft Defender Advanced Hunting to complete the user activity KQL exercise.
+- Encountered authentication error AADSTS500200.
+- Verified that the account was configured as a Member in Microsoft Entra ID, using a federated personal Microsoft Account identity.
+- The Microsoft Defender portal rejected the personal account during a subsequent sign-in attempt.
+- No identity or permission changes were made to the existing account.
+- Previously completed AuditLogs queries and successful log ingestion validation were retained as evidence.
+
+**Outcome:** The additional user activity KQL exercise was not completed due to the authentication limitation.
 
 ## Key Learnings
 
@@ -54,8 +65,8 @@ North Europe was selected as an alternative region, and the workspace configurat
 - Workspace pricing depends on data ingestion and retention.
 - Azure deployment errors can be investigated before creating resources.
 
-## Evidence
 
+## Evidence
 
 ![Log Analytics workspace configuration](screenshots/Lab27Sentinel_1.png)
 
