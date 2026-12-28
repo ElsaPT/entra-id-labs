@@ -3,13 +3,18 @@
 
 ## Objective
 
-Explore Microsoft Sentinel, Azure Log Analytics, and Kusto Query Language (KQL) for identity security monitoring.
+Explore Microsoft Sentinel, Azure Log Analytics, and Kusto Query Language (KQL) for identity security monitoring, including Microsoft Entra ID audit log ingestion and investigation of identity-related events.
 
 ## Lab Environment
 
 - Microsoft Azure subscription
-- Azure Log Analytics
-- Microsoft Sentinel (configuration in progress)
+- Microsoft Entra ID tenant
+- Resource group: `SentinelLogAnalytics`
+- Log Analytics workspace: `TrainSC300`
+- Azure region: North Europe
+- Microsoft Sentinel
+- Microsoft Defender Advanced Hunting
+- Kusto Query Language (KQL)
 
 ## Tasks Performed
 
@@ -24,13 +29,35 @@ Explore Microsoft Sentinel, Azure Log Analytics, and Kusto Query Language (KQL) 
 7. Created and deployed the Log Analytics workspace.
 8. Added the workspace to Microsoft Sentinel.
 
-### Microsoft Entra ID Data Connector Validation
+### Microsoft Entra ID Data Connector Configuration
 
-- Verified that the Microsoft Entra ID data connector status was Connected.
-- Confirmed that Audit Logs were enabled and successfully ingested into Microsoft Sentinel.
-- Validated the connection using KQL queries.
+1. Accessed the Microsoft Entra ID data connector in Microsoft Sentinel.
+2. Reviewed the connector prerequisites and available log categories.
+3. Configured Microsoft Entra ID diagnostic settings.
+4. Created the diagnostic setting `EntraID-to-Sentinel`.
+5. Enabled `AuditLogs`.
+6. Selected the Log Analytics workspace as the destination.
+7. Saved the diagnostic setting.
+8. Verified that the Microsoft Entra ID data connector status was **Connected**.
 
+### Audit Log Generation and Validation
 
+1. Created a test user named `Lab 27 Audit Test`.
+2. Verified the user creation event in Microsoft Entra ID Audit Logs.
+3. Reviewed the modified properties associated with the event.
+4. Accessed Microsoft Defender Advanced Hunting.
+5. Selected the Microsoft Sentinel workspace.
+6. Executed a KQL query against the `AuditLogs` table.
+7. Confirmed that three audit records were returned during testing.
+
+The following KQL query was used:
+
+```kql
+AuditLogs
+| take 10
+```
+
+This query retrieves up to 10 records from the `AuditLogs` table.
 
 ## Challenges and Troubleshooting
 
@@ -38,77 +65,82 @@ Explore Microsoft Sentinel, Azure Log Analytics, and Kusto Query Language (KQL) 
 
 The initial deployment attempt encountered an Azure regional eligibility restriction (`RequestDisallowedByAzure`).
 
-North Europe was selected as an alternative region, and the workspace configuration passed validation.
+North Europe was selected as an alternative region, allowing the workspace to be validated and deployed successfully.
 
 ### Sign-in Logs Licensing Limitation
 
-- Checked the available Microsoft Entra ID licenses.
-- No account SKUs were found in the tenant.
-- Sign-in Logs export was not enabled because Microsoft Entra ID P1 or P2 licensing was unavailable.
+- Reviewed the available Microsoft Entra ID licenses.
+- The tenant displayed the message `No account SKUs found`.
+- Microsoft Entra ID P1 or P2 licensing was not available for exporting Sign-in Logs.
+- Sign-in Logs export was therefore not enabled.
 - Continued the lab using Audit Logs.
 
 ### Microsoft Defender Authentication Limitation
 
-- Attempted to access Microsoft Defender Advanced Hunting to complete the user activity KQL exercise.
-- Encountered authentication error AADSTS500200.
-- Verified that the account was configured as a Member in Microsoft Entra ID, using a federated personal Microsoft Account identity.
-- The Microsoft Defender portal rejected the personal account during a subsequent sign-in attempt.
-- No identity or permission changes were made to the existing account.
-- Previously completed AuditLogs queries and successful log ingestion validation were retained as evidence.
+- Successfully accessed Microsoft Defender Advanced Hunting earlier in the lab.
+- Subsequently encountered authentication error `AADSTS500200` when attempting to return to the portal.
+- Verified that the account was configured as a Member in Microsoft Entra ID with a federated personal Microsoft Account identity.
+- The subsequent sign-in attempt was rejected because the application did not accept the personal Microsoft account.
+- No changes were made to the existing identity or permissions.
+- Previously completed KQL queries and log ingestion validation were retained as evidence.
 
-**Outcome:** The additional user activity KQL exercise was not completed due to the authentication limitation.
+**Outcome:** The additional User IDs query specified in the original lab instructions was not completed because of the subsequent authentication limitation.
 
 ## Key Learnings
 
 - Microsoft Sentinel uses Log Analytics workspaces to store and query security data.
-- Azure resource deployment depends on regional availability and subscription eligibility.
-- Workspace pricing depends on data ingestion and retention.
-- Azure deployment errors can be investigated before creating resources.
-
+- Microsoft Entra ID diagnostic settings can forward audit logs to a Log Analytics workspace.
+- Data connector configuration and log ingestion can be validated independently.
+- Audit Logs provide visibility into identity-related administrative activities.
+- KQL enables security data to be queried and investigated.
+- Exporting Sign-in Logs requires appropriate Microsoft Entra ID licensing.
+- Azure resource deployment can be affected by regional and subscription restrictions.
+- Personal Microsoft accounts and organizational identities can have different authentication requirements.
 
 ## Evidence
 
-![Log Analytics workspace configuration](screenshots/Lab27Sentinel_1.png)
+screenshots/Lab27Sentinel_1.png
 
 *Figure 1 – Successfully validated a Log Analytics workspace configuration in North Europe for Microsoft Sentinel.*
 
-
-![Log Analytics workspace configuration](screenshots/Lab27Sentinel_2.png)
+screenshots/Lab27Sentinel_2.png
 
 *Figure 2 – Successfully deployed an Azure Log Analytics workspace in North Europe.*
 
-
-![Log Analytics workspace configuration](screenshots/Lab27Sentinel_3.png)
+screenshots/Lab27Sentinel_3.png
 
 *Figure 3 – Successfully enabled Microsoft Sentinel on the TrainSC300 Log Analytics workspace.*
 
-
-![Log Analytics workspace configuration](screenshots/Lab27Sentinel_4.png)
+screenshots/Lab27Sentinel_4.png
 
 *Figure 4 – Microsoft Sentinel workspace successfully connected to the Microsoft Defender portal.*
 
-![Log Analytics workspace configuration](screenshots/Lab27Sentinel_5.png)
+screenshots/Lab27Sentinel_5.png
 
 *Figure 5 – Configuring Microsoft Entra ID diagnostic settings to forward AuditLogs to the Microsoft Sentinel Log Analytics workspace.*
 
-
-![Log Analytics workspace configuration](screenshots/Lab27Sentinel_6.png)
+screenshots/Lab27Sentinel_6.png
 
 *Figure 6 – Verifying the creation of a test user through Microsoft Entra ID audit logs and modified properties.*
 
-![Log Analytics workspace configuration](screenshots/Lab27Sentinel_7.png)
+screenshots/Lab27Sentinel_7.png
 
-*Figure 7 – Executing a KQL query against the AuditLogs table in Microsoft Defender Advanced Hunting to validate log ingestion.*
+*Figure 7 – Executing a KQL query against the AuditLogs table in Microsoft Defender Advanced Hunting.*
 
-![Log Analytics workspace configuration](screenshots/Lab27Sentinel_8.png)
+screenshots/Lab27Sentinel_8.png
 
 *Figure 8 – Microsoft Entra ID data connector successfully connected to Microsoft Sentinel, with Audit Logs enabled.*
 
 ## Status
 
-In Progress – Workspace configuration validated; deployment and Microsoft Sentinel integration pending.
+**Partially Completed – Core Configuration and Audit Log Validation Successful**
 
-
+- Log Analytics workspace successfully deployed.
+- Microsoft Sentinel enabled.
+- Microsoft Entra ID data connector connected.
+- Audit Logs successfully configured and queried.
+- Sign-in Logs export not enabled due to licensing limitations.
+- Original User IDs query not completed due to subsequent authentication restrictions.
 
 ## SC-300 Exam Topics and Subtopics Covered
 
@@ -118,7 +150,7 @@ In Progress – Workspace configuration validated; deployment and Microsoft Sent
 
 - **2. Implement authentication and access management**
   - **2.3. Manage risk by using Microsoft Entra ID Protection** (indirectly related)
-    - Monitor and investigate identity-related risks.
+    - Identity monitoring and investigation concepts.
 
 - **Cross-cutting technical skills**
   - Microsoft Entra ID Audit Logs
