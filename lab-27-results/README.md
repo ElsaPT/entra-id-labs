@@ -1,4 +1,4 @@
-<img width="455" height="320" alt="image" src="https://github.com/user-attachments/assets/c9626620-945a-4f54-9a55-1359f9e7424f" />
+
 # Lab 27 – Microsoft Sentinel & KQL
 
 ## Objective
