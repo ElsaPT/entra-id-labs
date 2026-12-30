@@ -1,4 +1,4 @@
-# Lab 16 – Azure Key Vault & Managed Identities
+<img width="955" height="415" alt="image" src="https://github.com/user-attachments/assets/93e8cdc3-8fbe-48b1-8162-fea2ffdf55b6" /># Lab 16 – Azure Key Vault & Managed Identities
 
 ## Objective
 
@@ -86,6 +86,9 @@ Automatic shutdown was disabled to complete the configuration. Manual deallocati
 
 ![Conditional Access licensing restriction](screenshots/Lab16_key_vault_4.png)
 *Figure 4 – System-assigned managed identity successfully enabled on the Azure virtual machine vm-sc300-lab16.*
+
+![Conditional Access licensing restriction](screenshots/Lab16_key_vault_5.png)
+*Figure 5 – Azure Key Vault access policy configured to grant the vm-sc300-lab16 managed identity Get permission for secrets.*
 
 ## Status
 
