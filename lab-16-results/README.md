@@ -93,6 +93,12 @@ Automatic shutdown was disabled to complete the configuration. Manual deallocati
 ![Conditional Access licensing restriction](screenshots/Lab16_key_vault_6.png)
 *Figure 6 – Successfully acquired an Azure Key Vault access token using the Ubuntu VM's system-assigned managed identity.*
 
+![Conditional Access licensing restriction](screenshots/Lab16_key_vault_7.png)
+*Figure 7 – Successful validation of Azure Key Vault secret retrieval using the system-assigned managed identity of the Ubuntu VM `vm-sc300-lab16`. The KQL-independent REST API test returned HTTP 200 (SUCCESS), confirming authorized access to `Lab16-TestSecret` without storing credentials or exposing the secret value.*
+
+![Conditional Access licensing restriction](screenshots/Lab16_key_vault_8.png)
+*Figure 8 – Azure virtual machine vm-sc300-lab16 successfully stopped and deallocated after completing the managed identity and Key Vault access validation, preventing further VM compute charges.*
+
 ## Status
 
 **In Progress – Key Vault and VM Deployment Completed**
