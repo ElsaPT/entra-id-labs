@@ -72,15 +72,15 @@ Automatic shutdown was disabled to complete the configuration. Manual deallocati
 
 ## Evidence
 
-screenshots/Lab16_key_vault_1.png
+![Conditional Access licensing restriction](screenshots/Lab16_key_vault_1.png)
 
 *Figure 1 – Azure Key Vault configuration reviewed in North Europe before deployment.*
 
-screenshots/Lab16_key_vault_2.png
+![Conditional Access licensing restriction](screenshots/Lab16_key_vault_2.png)
 
 *Figure 2 – Successful deployment of the Azure Key Vault `kv-sc300-elsa16` in the `rgSC300KeyVault` resource group.*
 
-screenshots/Lab16_VM_3.png
+![Conditional Access licensing restriction](screenshots/Lab16_key_vault_3.png)
 
 *Figure 3 – Successful deployment of the Ubuntu virtual machine `vm-sc300-lab16` in Belgium Central for the Azure Managed Identity lab.*
 
