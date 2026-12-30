@@ -90,6 +90,9 @@ Automatic shutdown was disabled to complete the configuration. Manual deallocati
 ![Conditional Access licensing restriction](screenshots/Lab16_key_vault_5.png)
 *Figure 5 – Azure Key Vault access policy configured to grant the vm-sc300-lab16 managed identity Get permission for secrets.*
 
+![Conditional Access licensing restriction](screenshots/Lab16_key_vault_6.png)
+*Figure 6 – Successfully acquired an Azure Key Vault access token using the Ubuntu VM's system-assigned managed identity.*
+
 ## Status
 
 **In Progress – Key Vault and VM Deployment Completed**
