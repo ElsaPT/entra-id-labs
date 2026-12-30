@@ -84,6 +84,9 @@ Automatic shutdown was disabled to complete the configuration. Manual deallocati
 
 *Figure 3 – Successful deployment of the Ubuntu virtual machine `vm-sc300-lab16` in Belgium Central for the Azure Managed Identity lab.*
 
+![Conditional Access licensing restriction](screenshots/Lab16_key_vault_4.png)
+*Figure 4 – System-assigned managed identity successfully enabled on the Azure virtual machine vm-sc300-lab16.*
+
 ## Status
 
 **In Progress – Key Vault and VM Deployment Completed**
