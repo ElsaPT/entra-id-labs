@@ -1,4 +1,4 @@
-<img width="955" height="415" alt="image" src="https://github.com/user-attachments/assets/93e8cdc3-8fbe-48b1-8162-fea2ffdf55b6" /># Lab 16 – Azure Key Vault & Managed Identities
+# Lab 16 – Azure Key Vault & Managed Identities
 
 ## Objective
 
@@ -101,15 +101,18 @@ Automatic shutdown was disabled to complete the configuration. Manual deallocati
 
 ## Status
 
-**In Progress – Key Vault and VM Deployment Completed**
+**Completed – Core Lab Objectives Successfully Validated**
 
 - **Completed:** Azure Key Vault creation and deployment.
 - **Completed:** Ubuntu virtual machine deployment.
-- **Configured:** System-assigned managed identity during VM creation.
-- **Pending:** Verification of the VM managed identity.
-- **Pending:** Key Vault secret creation and access policy configuration.
-- **Pending:** Testing secret retrieval using the managed identity.
-- **Pending:** Resource cleanup after testing.
+- **Completed:** System-assigned managed identity enabled and verified.
+- **Completed:** Key Vault test secret creation.
+- **Completed:** Key Vault access policy configured with the Get secret permission.
+- **Completed:** Managed identity authentication successfully validated.
+- **Completed:** Secret retrieval successfully validated through the Azure Key Vault REST API (HTTP 200).
+- **Completed:** Virtual machine stopped and deallocated to prevent further compute charges.
+
+**Cost management note:** The VM is deallocated, but associated storage and other retained Azure resources may continue to incur charges.
 
 ## SC-300 Exam Topics and Subtopics Covered
 
